@@ -1,0 +1,13 @@
+sku,day_type,baseline,days,MAE,RMSE,bias,too_low,too_high
+SKU-A,all days,Last value,4,3.0000,3.5355,-1.5000,2,1
+SKU-A,all days,Moving average,4,5.0000,5.0000,0.0000,2,2
+SKU-A,promotion,Last value,2,4.5000,4.5277,-4.5000,2,0
+SKU-A,promotion,Moving average,2,5.0000,5.0000,-5.0000,2,0
+SKU-A,no promotion,Last value,2,1.5000,2.1213,1.5000,0,1
+SKU-A,no promotion,Moving average,2,5.0000,5.0000,5.0000,0,2
+ALL,all days,Last value,4,3.0000,3.5355,-1.5000,2,1
+ALL,all days,Moving average,4,5.0000,5.0000,0.0000,2,2
+ALL,promotion,Last value,2,4.5000,4.5277,-4.5000,2,0
+ALL,promotion,Moving average,2,5.0000,5.0000,-5.0000,2,0
+ALL,no promotion,Last value,2,1.5000,2.1213,1.5000,0,1
+ALL,no promotion,Moving average,2,5.0000,5.0000,5.0000,0,2

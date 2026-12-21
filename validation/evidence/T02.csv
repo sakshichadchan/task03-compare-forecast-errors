@@ -1,0 +1,5 @@
+test,date,sku,units,promotion,last_value,moving_average,day_type,status,last_value_error,moving_average_error
+next_day,2026-01-01,SKU-A,20,0,23,25,no promotion,scored,3.0000,5.0000
+next_day,2026-01-02,SKU-A,,1,26,25,promotion,not scored: units blank,,
+next_day,2026-01-03,SKU-A,20,,20,25,promotion unknown,scored,0.0000,5.0000
+next_day,2026-01-04,SKU-A,30,1,25,25,promotion,scored,-5.0000,-5.0000

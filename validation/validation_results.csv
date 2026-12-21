@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"40 days scored: SKU-01 14, SKU-02 13, SKU-03 13; 18 promotion days, 22 other days","40 days scored: SKU-01 14, SKU-02 13, SKU-03 13; 18 promotion days, 22 other days",pass,validation/evidence/T01.csv
+T02,Missing or empty input,3 of 4 days scored; 2026-01-02 not scored: units blank; 1 day in its own 'promotion unknown' group,3 of 4 days scored; 2026-01-02 not scored: units blank; 1 day in its own 'promotion unknown' group,pass,validation/evidence/T02.csv
+T03,Constraint violation,stopped: units must be a whole number of 0 or more (file row 3),stopped: units must be a whole number of 0 or more (file row 3),pass,validation/evidence/T03.txt
+T04,Completely empty file,stopped: input file is empty,stopped: input file is empty,pass,validation/evidence/T04.txt
+T05,Known answer,"all days: MAE 3.0000, RMSE 3.5355, bias -1.5000; promotion: MAE 4.5000, RMSE 4.5277, bias -4.5000","all days: MAE 3.0000, RMSE 3.5355, bias -1.5000; promotion: MAE 4.5000, RMSE 4.5277, bias -4.5000",pass,validation/evidence/T05.csv
+T06,Altered actual value,stopped: units for SKU-01 on 2026-02-10 differs from practice-data.csv,stopped: units for SKU-01 on 2026-02-10 differs from practice-data.csv,pass,validation/evidence/T06.txt
+T07,Agreement with Task 02,16 of 16 scores match Task 02,16 of 16 scores match Task 02,pass,validation/evidence/T07.txt

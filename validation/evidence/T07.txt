@@ -1,0 +1,16 @@
+ALL Last value MAE: Task 02 4.4000, Task 03 4.4000, same
+ALL Last value RMSE: Task 02 5.3666, Task 03 5.3666, same
+ALL Moving average MAE: Task 02 3.7607, Task 03 3.7607, same
+ALL Moving average RMSE: Task 02 4.5292, Task 03 4.5292, same
+SKU-01 Last value MAE: Task 02 4.0000, Task 03 4.0000, same
+SKU-01 Last value RMSE: Task 02 5.6188, Task 03 5.6188, same
+SKU-01 Moving average MAE: Task 02 3.6633, Task 03 3.6633, same
+SKU-01 Moving average RMSE: Task 02 4.8217, Task 03 4.8218, same
+SKU-02 Last value MAE: Task 02 4.7692, Task 03 4.7692, same
+SKU-02 Last value RMSE: Task 02 5.2035, Task 03 5.2035, same
+SKU-02 Moving average MAE: Task 02 3.4835, Task 03 3.4835, same
+SKU-02 Moving average RMSE: Task 02 4.2221, Task 03 4.2221, same
+SKU-03 Last value MAE: Task 02 4.4615, Task 03 4.4615, same
+SKU-03 Last value RMSE: Task 02 5.2477, Task 03 5.2477, same
+SKU-03 Moving average MAE: Task 02 4.1429, Task 03 4.1429, same
+SKU-03 Moving average RMSE: Task 02 4.5007, Task 03 4.5007, same

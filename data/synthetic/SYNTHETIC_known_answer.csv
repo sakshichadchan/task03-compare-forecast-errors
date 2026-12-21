@@ -1,0 +1,5 @@
+test,date,sku,units,promotion,last_value,moving_average
+next_day,2026-01-01,SKU-A,20,0,23,25
+next_day,2026-01-02,SKU-A,30,1,26,25
+next_day,2026-01-03,SKU-A,20,0,20,25
+next_day,2026-01-04,SKU-A,30,1,25,25

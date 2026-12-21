@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 386" role="img" aria-label="Average forecast error by SKU and day type" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="860" height="386" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="600" fill="#191919">Both baselines forecast too low on promotion days</text>
+<text x="20" y="48" fill="#666666">Average error in units (forecast minus actual). Below zero means too low. Synthetic data.</text>
+<rect x="20" y="60" width="12" height="12" rx="2" fill="#f47230"/><text x="38" y="71" fill="#666666">Promotion</text>
+<rect x="150" y="60" width="12" height="12" rx="2" fill="#257de0"/><text x="168" y="71" fill="#666666">No promotion</text>
+<text x="50" y="98" font-weight="600" fill="#191919">Last value</text>
+<line x1="50" x2="400" y1="310" y2="310" stroke="#e7e7e7"/><text x="42" y="314" text-anchor="end" fill="#666666">-4</text>
+<line x1="50" x2="400" y1="258" y2="258" stroke="#e7e7e7"/><text x="42" y="262" text-anchor="end" fill="#666666">-2</text>
+<line x1="50" x2="400" y1="206" y2="206" stroke="#c2c2c2"/><text x="42" y="210" text-anchor="end" fill="#666666">0</text>
+<line x1="50" x2="400" y1="154" y2="154" stroke="#e7e7e7"/><text x="42" y="158" text-anchor="end" fill="#666666">2</text>
+<path d="M85,206V293.0q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-01, promotion: -3.50 units over 6 days</title></path><text x="97" y="312.0" text-anchor="middle" font-size="11" fill="#191919">-3.5</text>
+<path d="M111,206V135.2q0,-4 4,-4h16q4,0 4,4V206z" fill="#257de0"><title>SKU-01, no promotion: +2.88 units over 8 days</title></path><text x="123" y="126.2" text-anchor="middle" font-size="11" fill="#191919">+2.9</text>
+<text x="110" y="366" text-anchor="middle" fill="#191919">SKU-01</text>
+<path d="M200,206V293.0q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-02, promotion: -3.50 units over 6 days</title></path><text x="212" y="312.0" text-anchor="middle" font-size="11" fill="#191919">-3.5</text>
+<path d="M226,206V154.3q0,-4 4,-4h16q4,0 4,4V206z" fill="#257de0"><title>SKU-02, no promotion: +2.14 units over 7 days</title></path><text x="238" y="145.3" text-anchor="middle" font-size="11" fill="#191919">+2.1</text>
+<text x="225" y="366" text-anchor="middle" fill="#191919">SKU-02</text>
+<path d="M315,206V271.3q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-03, promotion: -2.67 units over 6 days</title></path><text x="327" y="290.3" text-anchor="middle" font-size="11" fill="#191919">-2.7</text>
+<path d="M341,206V172.9q0,-4 4,-4h16q4,0 4,4V206z" fill="#257de0"><title>SKU-03, no promotion: +1.43 units over 7 days</title></path><text x="353" y="163.9" text-anchor="middle" font-size="11" fill="#191919">+1.4</text>
+<text x="340" y="366" text-anchor="middle" fill="#191919">SKU-03</text>
+<text x="450" y="98" font-weight="600" fill="#191919">Moving average</text>
+<line x1="450" x2="800" y1="310" y2="310" stroke="#e7e7e7"/><text x="442" y="314" text-anchor="end" fill="#666666">-4</text>
+<line x1="450" x2="800" y1="258" y2="258" stroke="#e7e7e7"/><text x="442" y="262" text-anchor="end" fill="#666666">-2</text>
+<line x1="450" x2="800" y1="206" y2="206" stroke="#c2c2c2"/><text x="442" y="210" text-anchor="end" fill="#666666">0</text>
+<line x1="450" x2="800" y1="154" y2="154" stroke="#e7e7e7"/><text x="442" y="158" text-anchor="end" fill="#666666">2</text>
+<path d="M485,206V320.2q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-01, promotion: -4.55 units over 6 days</title></path><text x="497" y="339.2" text-anchor="middle" font-size="11" fill="#191919">-4.5</text>
+<path d="M511,206V174.7q0,-4 4,-4h16q4,0 4,4V206z" fill="#257de0"><title>SKU-01, no promotion: +1.36 units over 8 days</title></path><text x="523" y="165.7" text-anchor="middle" font-size="11" fill="#191919">+1.4</text>
+<text x="510" y="366" text-anchor="middle" fill="#191919">SKU-01</text>
+<path d="M600,206V285.0q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-02, promotion: -3.19 units over 6 days</title></path><text x="612" y="304.0" text-anchor="middle" font-size="11" fill="#191919">-3.2</text>
+<path d="M626,206V185.1q0,-4 4,-4h16q4,0 4,4V206z" fill="#257de0"><title>SKU-02, no promotion: +0.96 units over 7 days</title></path><text x="638" y="176.1" text-anchor="middle" font-size="11" fill="#191919">+1.0</text>
+<text x="625" y="366" text-anchor="middle" fill="#191919">SKU-02</text>
+<path d="M715,206V271.3q0,4 4,4h16q4,0 4,-4V206z" fill="#f47230"><title>SKU-03, promotion: -2.67 units over 6 days</title></path><text x="727" y="290.3" text-anchor="middle" font-size="11" fill="#191919">-2.7</text>
+<path d="M741,206V206.0q0,-2.6531142857142913 2.6531142857142913,-2.6531142857142913h18.693771428571416q2.6531142857142913,0 2.6531142857142913,2.6531142857142913V206z" fill="#257de0"><title>SKU-03, no promotion: +0.10 units over 7 days</title></path><text x="753" y="198.3" text-anchor="middle" font-size="11" fill="#191919">+0.1</text>
+<text x="740" y="366" text-anchor="middle" fill="#191919">SKU-03</text>
+</svg>

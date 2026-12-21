@@ -1,0 +1,11 @@
+test,sku,baseline,days_scored,MAE,RMSE,WAPE_%,bias
+next_day,ALL,Last value,40,4.4,5.3666,13.243,-0.25
+next_day,ALL,Moving average,40,3.7607,4.5292,11.3189,-1.1036
+next_day,SKU-01,Last value,14,4.0,5.6188,12.069,0.1429
+next_day,SKU-01,Moving average,14,3.6633,4.8217,11.053,-1.1735
+next_day,SKU-02,Last value,13,4.7692,5.2035,14.4522,-0.4615
+next_day,SKU-02,Moving average,13,3.4835,4.2221,10.5561,-0.956
+next_day,SKU-03,Last value,13,4.4615,5.2477,13.3028,-0.4615
+next_day,SKU-03,Moving average,13,4.1429,4.5007,12.3526,-1.1758
+frozen,ALL,Last value,40,3.75,4.4385,11.2867,-1.55
+frozen,ALL,Moving average,40,4.0643,4.843,12.2326,-2.4571

@@ -1,0 +1,9 @@
+situation,baseline,days,MAE,RMSE,bias,too_low,too_high
+promotion starts,Last value,11,5.7273,6.9479,-4.8182,9,1
+promotion starts,Moving average,11,3.8701,5.1440,-3.5585,10,1
+promotion continues,Last value,7,4.7143,5.1962,-0.7143,3,4
+promotion continues,Moving average,7,4.2653,4.8557,-3.3265,5,1
+day after a promotion,Last value,11,3.2727,4.3693,3.0909,1,9
+day after a promotion,Moving average,11,2.9610,3.4705,0.3636,6,5
+no promotion on either day,Last value,11,4.0000,4.4924,1.2727,4,6
+no promotion on either day,Moving average,11,4.1299,4.5921,1.2987,4,7
